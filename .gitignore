@@ -1,0 +1,5 @@
+.next-action-ledger/
+__pycache__/
+*.sqlite*
+*.db
+error.log

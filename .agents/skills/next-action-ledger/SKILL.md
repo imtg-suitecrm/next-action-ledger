@@ -1,0 +1,11 @@
+---
+name: next-action-ledger
+description: Capture a user's clear commitments and next actions in SQLite, update their status, or answer what is due, waiting, or in flight. Do not capture ideas, examples, or hypotheticals.
+---
+
+Use the bundled `scripts/ledger.py` relative to this SKILL.md. Use Python 3.9+; run `python3 PATH/ledger.py --help` for command options. Run from the intended workspace. If you cannot identify a database for that workspace, do not silently switch to another. Never import or send anything externally. Pass all user text as literal arguments, not shell code (use an argument array or quote it safely).
+
+- Capture only commitments the user makes, or asks to track. Distinguish a request for you to do work now from a commitment of theirs. Resolve dates by the user's local date/timezone; if unsure, leave the date empty or clarify when material. Do not add dates, projects, delegated owners or tasks by inference. Break distinct commitments into separate actions.
+- Use `list` to find an existing action before creating another if context suggests a repeat. Use `capture "Send revised estimate" --project "Workshop launch" --due YYYY-MM-DD` (both options optional; omit them if unstated). Capture is idempotent for the same active title and project. A repeated capture doesn't overwrite a date: update explicitly by ID. When a user explicitly creates a project with no next action, use `project "Workshop launch"`; don't invent an action.
+- Use `update ID --status waiting --owner NAME` for a delegated item, with `--due YYYY-MM-DD` for a stated follow-up date. Use `--status done` or `cancelled` only on user report/direction, or verified completion of a task you own. Use `--clear-due` if asked to remove a date. Use `focus --through YYYY-MM-DD` to retrieve active dated actions through that date, including overdue and waiting. Undated next actions appear separately.
+- Confirm briefly only after successful output, e.g. “Saved #4: send revised estimate, Tuesday.” If a write fails or permission is denied, say it was not saved. Do not claim the skill watches other chats, performs background capture, or sends reminders.
