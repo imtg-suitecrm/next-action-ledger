@@ -1,6 +1,25 @@
 # Next Action Ledger
 
-Remember the next action, not the conversation. A portable agent skill and a local SQLite ledger for projects, next actions and things you're waiting on.
+**Close the chat. Keep the commitment.**
+
+A local SQLite ledger for projects, next actions and things you're waiting on, with a skill for Codex and OpenCode.
+
+![Terminal demo: OpenCode saves a commitment to label seed trays; a fresh Codex session finds it in the same local ledger.](docs/terminal-demo.svg)
+
+<details>
+<summary>Read the demo as text</summary>
+
+**OpenCode:** “I will label the seed trays on 10 December 2026 for Garden workshop.”
+
+> Saved #1: label the seed trays, Garden workshop, 10 Dec 2026.
+
+**Fresh Codex session, same checkout:** “What do I owe by 10 December 2026?”
+
+> You have one action due by **10 December 2026**: label the seed trays for the Garden workshop.
+
+These are excerpts from real sessions using example data. The second session reads the same SQLite file, not the first chat.
+
+</details>
 
 ## Try it
 

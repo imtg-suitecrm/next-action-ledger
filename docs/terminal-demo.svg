@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 438" width="880" height="438" role="img" aria-labelledby="title desc">
+  <title id="title">One commitment, two terminal sessions</title>
+  <desc id="desc">OpenCode saves a commitment to label seed trays. A fresh Codex session retrieves the same commitment from the local SQLite ledger.</desc>
+  <rect x="1" y="1" width="878" height="436" rx="20" fill="#0d1521" stroke="#344659" stroke-width="2"/>
+  <g font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif">
+    <text x="28" y="34" font-size="15" font-weight="700" letter-spacing="2.2" fill="#9fc0da">NEXT ACTION LEDGER / TERMINAL DEMO</text>
+    <rect x="26" y="55" width="828" height="158" rx="11" fill="#152235" stroke="#35475e"/>
+    <rect x="26" y="231" width="828" height="158" rx="11" fill="#152235" stroke="#35475e"/>
+    <text x="48" y="84" font-size="19" font-weight="700" fill="#7ee8cc">01 / OpenCode saves it</text>
+    <text x="48" y="260" font-size="19" font-weight="700" fill="#7ee8cc">02 / A fresh Codex session finds it</text>
+    <path d="M48 97H832 M48 273H832" stroke="#35475e"/>
+    <text x="28" y="416" font-size="15" fill="#bdcbd8">Real session excerpts  ·  Same checkout and SQLite file  ·  Example data only</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19">
+    <text x="48" y="123" fill="#f8fbff">&gt; I will label the seed trays on 10 December 2026</text>
+    <text x="71" y="147" fill="#f8fbff">for Garden workshop.</text>
+    <text x="48" y="181" fill="#7ee8cc">Saved #1: label the seed trays, Garden workshop,</text>
+    <text x="48" y="202" fill="#7ee8cc">10 Dec 2026.</text>
+    <text x="48" y="300" fill="#f8fbff">&gt; What do I owe by 10 December 2026?</text>
+    <text x="48" y="334" fill="#7ee8cc">You have one action due by 10 December 2026:</text>
+    <text x="48" y="359" fill="#7ee8cc">label the seed trays for the Garden workshop.</text>
+  </g>
+</svg>
